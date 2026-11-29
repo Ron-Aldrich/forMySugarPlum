@@ -728,6 +728,35 @@ Goodnight and sleep po mamaya!`
       `
     },
 
+    {
+      date: "2026-11-29",
+      photos: [
+        "/upt/nov29/1.jpg",
+        "/upt/nov29/2.jpg",
+        "/upt/nov29/3.jpg",
+        "/upt/nov29/4.png",
+        
+       
+  
+      ],
+
+      message: `holaa good evening po:>
+
+      Ayun nag church me kanina as u can see and umuwi kaagad after ng youth fellowship cuz inasikaso ko yung voting website and done na sha hehe, yung nomination and registration palang natapos ko mwehehe. (https://ausfellows.site)
+
+      Ako raw yung gagawing head sa buong technical producttion sa council huhu😭😭
+
+      I am still wondering parinn:<. about sa notes mooo:(
+      
+      I hope you're doing well po and always do your best po
+
+      I miss you so much!
+
+      Good night and sleepwell po latur!:>
+
+      `
+    },
+
     
   ]
 };
