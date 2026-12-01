@@ -757,6 +757,65 @@ Goodnight and sleep po mamaya!`
       `
     },
 
+    {
+      date: "2026-11-30",
+      photos: [
+        "/upt/nov30/1.jpg",
+        "/upt/nov29/2.jpg",
+        "/upt/nov29/3.jpg",
+        "/upt/nov29/4.png",
+        
+       
+  
+      ],
+
+      message: `Hola kc:>
+        So it’s already dec and 3:45 am, here muna me mag update cuz nakahiga na me but ilalagay ko rin sa website tomorrow night pu, i dunno if mag sleep pa me or what:<, kasi nag rush me ng parol kasi what time na kami nakauwi eh around 12 po and now lang po ako nataposs. And may another pa pero bukas kona gagawin kasi 7pm naman class nya sa amin, and in the morning after class tatapusin ko yung website😭😭😭 may revision ulit huhu
+
+        Pero ayun, soafer fun kahapon, hindi me nag regret na sumama mwehehe si god na yun ihh
+
+        I hope this december is ma activate mo na yung better version na KC2.0 HAHAHAHA. 
+
+        Take care po mamaya sa school ha and always do ur best po!!
+
+        Sleep well kc! Imissyousomuch!!
+
+      `
+    },
+
+    {
+      date: "2026-12-01",
+      photos: [
+        "/upt/dec1/1.jpg",
+        "/upt/dec1/2.jpg",
+        "/upt/dec1/3.jpg",
+        "/upt/dec1/4.jpg",
+        
+       
+  
+      ],
+
+      message: `Holla Good early morning po :>
+      Sorry now lang cuz nag call us dibah mwehehe
+
+      Thank you somuch po:> am omki na po mwehehe
+
+      kanina nag rush me mag code as you can see sa cafe "wow coder si kuya" HAHAHAHA, tas nakakainis may role play kami sa rizal na subject ako pa leader 😭😭
+
+      Ayun mag j-judge pa me ng films hehe
+
+      I hope you're doing well po:>
+
+      Sleep well po and sweetdreams!
+      I miss you!!!
+
+      `
+    },
+
+    
+
+    
+
     
   ]
 };
