@@ -790,9 +790,7 @@ Goodnight and sleep po mamaya!`
         "/upt/dec1/2.jpg",
         "/upt/dec1/3.jpg",
         "/upt/dec1/4.jpg",
-        
-       
-  
+
       ],
 
       message: `Holla Good early morning po :>
@@ -808,6 +806,29 @@ Goodnight and sleep po mamaya!`
 
       Sleep well po and sweetdreams!
       I miss you!!!
+
+      `
+    },
+
+     {
+      date: "2026-12-02",
+      photos: [
+        "/upt/dec2/1.jpg",
+        "/upt/dec2/2.jpg",
+        "/upt/dec2/3.jpg",
+        "/upt/dec2/4.jpg",
+
+      ],
+
+      message: `Good evening puu:>>
+
+      ayun nakakatamad, para akong tamad na walang ginawa buong araw huhu
+
+      I hope you're doing well and good po
+      and sana omki na ikaww
+
+      Goodnight and sleep well po and sweetdreams!!
+      I miss you muchmuch:>
 
       `
     },
