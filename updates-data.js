@@ -810,7 +810,7 @@ Goodnight and sleep po mamaya!`
       `
     },
 
-     {
+    {
       date: "2026-12-02",
       photos: [
         "/upt/dec2/1.jpg",
@@ -829,6 +829,37 @@ Goodnight and sleep po mamaya!`
 
       Goodnight and sleep well po and sweetdreams!!
       I miss you muchmuch:>
+
+      `
+    },
+
+
+    {
+      date: "2026-12-03",
+      photos: [
+        "/upt/dec3/1.jpg",
+        "/upt/dec3/2.jpg",
+        "/upt/dec3/3.jpg",
+        "/upt/dec3/4.jpg",
+
+      ],
+
+      message: `Henloo Good evening poo:>
+
+      It's 10:39 PM and sorry now lang me nag update cuz marami me ginagawa huhu
+
+      And sa quiz sa Comprog huhu kainis isa nalang mali kooo 14/15 :/
+
+      Ayun panay na akez sa cafe HAHAHAHA cuz y not dibavhh may aircon pa mwehehe
+
+      I'm happy today cuz it's dec 3 na, and this website is still alive hehe:>
+      I will keep my promise:😉
+
+      I hope you're doing well po and always do your best po huh!
+
+      Goodnight and sleep well po, don't forget to pray po!
+
+      I miss you always:>
 
       `
     },
