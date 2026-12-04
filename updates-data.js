@@ -864,6 +864,31 @@ Goodnight and sleep po mamaya!`
       `
     },
 
+    {
+      date: "2026-12-04",
+      photos: [
+        "/upt/dec4/1.jpg",
+        "/upt/dec4/2.jpg",
+        
+
+      ],
+
+      message: `Hiii Good early morning huhu:>>
+      
+      Sorry very late po cuz tinapos ko po muna ung half nung edit hehe:>
+
+      So ganito, diba yung schedule ko is magulo kapag friday, kasi lahat ng subjects is online except sa PE, then may online class kami sa ethics 7 to 8:30 then and PE namin is 9 Am, then nung early ako pumasok nasa kalagitnaan na bigla nag chat yung pathfit na may sakit siya and hindi kami ma m-meet😭😭. Tapos napagalitan pa ako ng ethics bakit daw ako bumabyahe eh nasa online class, hindi nalang siya naging happy kasi nag attend ako kahit papano huhuh
+
+      Ayun later 4pm na alis namin hehe
+
+      I hope na you're doing well po and greeat:>
+
+      Goodnight and sleep well po, sweet dreams
+      I miss you always:>
+
+      `
+    },
+
     
 
     
