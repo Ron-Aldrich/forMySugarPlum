@@ -889,6 +889,37 @@ Goodnight and sleep po mamaya!`
       `
     },
 
+
+    {
+      date: "2026-12-07",
+      photos: [
+        "/upt/dec7/1.jpg",
+        "/upt/dec7/2.jpg",
+        "/upt/dec7/3.jpg",
+        "/upt/dec7/4.jpg",
+        "/upt/dec7/5.jpg",
+        "/upt/dec7/6.jpg",
+       
+      
+        
+
+      ],
+
+      message: `Hello Good evening po:>
+
+      Sorry po cuz wala me update yesterday :<
+
+      Paskuhan ng school namin kaya diretso agad me school pag uwi ko here sa tuguegarao AHAHHA, soafer nakaka tayerddd
+
+      Ayun Am a bit sad yesterday and now, cuz ang dry ng messages mo sa ig:< but it's okay po
+
+      Always take care po
+      have a good night and sleep well po!
+      I miss you
+
+      `
+    },
+
     
 
     
