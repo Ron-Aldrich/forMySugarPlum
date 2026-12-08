@@ -920,6 +920,30 @@ Goodnight and sleep po mamaya!`
       `
     },
 
+    {
+      date: "2026-12-08",
+      photos: [
+        "/upt/dec8/1.jpg",
+        
+       
+      
+        
+
+      ],
+
+      message: `Hii KC! Good evening po
+
+      Ermm Baka sometimes nalang me makapag update here sa website, cuz sometimes is busy me and ganun-ganun rin naman kasi yung routine ko every day hehe. I will update nalang here yung mga memorable, and depends na po sayo if still mo parin 'to i open
+
+      And always take care po ha, and always do your best din po!
+
+      Goodnight and sleep well po latur!
+
+      I miss you & I love you
+
+      `
+    },
+
     
 
     
