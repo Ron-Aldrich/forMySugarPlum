@@ -945,7 +945,7 @@ Goodnight and sleep po mamaya!`
     },
 
     {
-      date: "2026-12-0-",
+      date: "2026-12-09",
       photos: [
         
         
