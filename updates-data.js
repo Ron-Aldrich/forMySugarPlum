@@ -944,6 +944,21 @@ Goodnight and sleep po mamaya!`
       `
     },
 
+    {
+      date: "2026-12-0-",
+      photos: [
+        
+        
+       
+      
+        
+
+      ],
+
+      message: `I miss you :<
+
+      `
+    },
     
 
     
