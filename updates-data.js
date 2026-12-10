@@ -947,15 +947,30 @@ Goodnight and sleep po mamaya!`
     {
       date: "2026-12-09",
       photos: [
-        
-        
-       
-      
-        
+  
 
       ],
 
       message: `I miss you :<
+
+      `
+    },
+
+     {
+      date: "2026-12-10",
+      photos: [
+        "/upt/dec10/1.jpg",
+        "/upt/dec10/2.jpg",
+  
+
+      ],
+
+      message: `Helloo  Good early morning po.
+
+      Last nigth is panay akue review then na 0 kami lahat sa quiz dahil sa nag spill nang answer key huhuh, dissapointed ako pero masay akasi lahat kami bagsak AHHAHAHAHAHA kainis
+
+      I hope you're doing well and always take care.
+      Goodnigth and sleep well. i miss you!
 
       `
     },
