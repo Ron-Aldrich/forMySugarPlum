@@ -974,6 +974,30 @@ Goodnight and sleep po mamaya!`
 
       `
     },
+
+    {
+      date: "2026-12-15",
+      photos: [
+        "/upt/dec15/1.jpg",
+        "/upt/dec15/2.jpg",
+  
+
+      ],
+
+      message: `Hello Good evening:>
+
+      Ayun am so happy cuz dumating na yung gimbal ko mwehehe. Need ko na mag tipid AHHAHAHA.
+      
+      And nakakainis parang bumabalik na naman ako sa dati kong safe zone :<
+
+      I hope you're doing well po and always take care po!
+
+      Good night and sleep well
+
+      I miss you so much:<
+
+      `
+    },
     
 
     
