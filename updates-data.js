@@ -998,6 +998,33 @@ Goodnight and sleep po mamaya!`
 
       `
     },
+
+    {
+      date: "2026-12-22",
+      photos: [
+        "/upt/dec22/1.jpg",
+        "/upt/dec22/2.jpg",
+        "/upt/dec22/3.jpg",
+  
+
+      ],
+
+      message: `Hiii Good early morning po:>
+
+      I have so many things to do kainis. Sorry now lang me nakapag update:> hihi
+
+      Ayun nung last sunday is nag cover na me sa church mwehehe, nakakapagochhh but it's okay lang poo basta para kay God mwehehe. Pero nung yung morning ko nung sunday is nakaka anoo, cuz ang sakit ng head ko and parang magsusuka ako buti nalang nakapag cover pa me. And kainis yung event na na cover ko nakaraan about dun sa aruga outreach, kasi need i blur yung mga muka ng bata😭😭. And ayun sa january na yung voting sa website that's why need ko na i fix agad huhu, but tapos naman naaa
+
+      I hope you're doing well po:>
+
+      I miss you so much:<
+
+      Goodnight and sleep well po:>
+      Lovelotsss!!!
+
+      `
+    },
+    
     
 
     
