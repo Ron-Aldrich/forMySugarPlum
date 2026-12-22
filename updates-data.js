@@ -1024,6 +1024,36 @@ Goodnight and sleep po mamaya!`
 
       `
     },
+
+
+    {
+      date: "2026-12-23",
+      photos: [
+        "/upt/dec23/1.jpg",
+       
+  
+
+      ],
+
+      message: `
+      Hello Good early morning:>
+
+      I can't sleep:<
+
+      Maybe it's because dun sa Lev, I dunno. Wala namang mali, but I feel jealous:< Napapa-overthink  ako  sometimes cuz ang aga mong mag-out kahit hindi ka pa naman matutulog. Pero  kapag nag-a-ask ako nagre-respond ka naman kaagad.
+
+      Then nung nakita ko na dumagdag yung followers mo, napaisip ako na baka madalas kayo mag-usap, kasi kapag ako na, parang ang bilis mong mag-out:< Well, hindi mo naman kailangan mag-reply sa'kin kasi it's not your obligation naman.
+
+      Also, yung sa note mo sa IG. Please ask meee I dunno what that's about:<
+
+      I'm telling you this for transparency lang and para ma-express ko rin yung nararamdaman ko right neow. .
+
+      I hope you're doing well.
+
+      Sleep well and sweet dreams! :>:<
+
+      `
+    },
     
     
 
