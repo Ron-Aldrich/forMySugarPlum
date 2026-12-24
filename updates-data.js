@@ -1054,9 +1054,28 @@ Goodnight and sleep po mamaya!`
 
       `
     },
-    
-    
 
+     {
+      date: "2026-12-25",
+      photos: [
+        "/upt/dec25/1.jpg",
+       
+  
+
+      ],
+
+      message: `
+      Hello Merry Christmas KC!
+
+      Hello! I hope marami kang na-achieve na goals for yourself this December. And don't put too much pressure on yourself cuz I know youuu. Just do your best po always, and stay strong po. :))
+      
+      Take care po Alwayss
+
+      Enjoy your day po. I Love youu!
+
+      `
+    },
+    
     
 
     
